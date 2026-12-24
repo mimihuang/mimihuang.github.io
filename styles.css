@@ -73,6 +73,31 @@ img {
   transform: translateY(0);
 }
 
+.gomoku-note {
+  margin: 0;
+  padding: 4px 12px;
+  background: var(--green-dark);
+  color: var(--white);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.gomoku-note a {
+  color: inherit;
+  text-decoration-color: currentColor;
+  text-underline-offset: 2px;
+}
+
+.gomoku-note a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.gomoku-note a:focus-visible {
+  outline-color: var(--white);
+}
+
 .site-header {
   position: sticky;
   z-index: 20;
