@@ -472,7 +472,7 @@ img {
   padding: 28px 0;
 }
 
-.site-footer p {
+.site-footer > div p {
   margin: 3px 0;
   color: var(--muted);
   font-size: 13px;
