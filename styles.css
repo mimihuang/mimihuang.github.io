@@ -619,15 +619,12 @@ img {
 .resource-card {
   padding: 27px;
   border: 1px solid var(--border);
+  border-top: 4px solid var(--green);
   background: var(--white);
 }
 
-.resource-card:nth-child(odd) {
-  border-top: 4px solid var(--green);
-}
-
-.resource-card:nth-child(even) {
-  border-top: 4px solid var(--coral);
+.resource-card.coral {
+  border-top-color: var(--coral);
 }
 
 .resource-card h2 {

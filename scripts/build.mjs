@@ -19,7 +19,11 @@ const required = [
   ...pages,
   "styles.css",
   "script.js",
-  "assets/miryam-huang.jpg"
+  "assets/miryam-huang.jpg",
+  "assets/quantum-gomoku.png",
+  "assets/the-last-train.png",
+  "assets/side-channel-music.png",
+  ".nojekyll"
 ];
 
 for (const file of required) {
@@ -41,12 +45,8 @@ if (!css.includes("@media (max-width: 720px)")) {
 }
 
 await mkdir(resolve(output, "assets"), { recursive: true });
-for (const page of pages) {
-  await cp(resolve(root, page), resolve(output, page));
+for (const file of required) {
+  await cp(resolve(root, file), resolve(output, file));
 }
-await cp(resolve(root, "styles.css"), resolve(output, "styles.css"));
-await cp(resolve(root, "script.js"), resolve(output, "script.js"));
-await cp(resolve(root, "assets/miryam-huang.jpg"), resolve(output, "assets/miryam-huang.jpg"));
-await cp(resolve(root, ".nojekyll"), resolve(output, ".nojekyll"));
 
 console.log("Build complete: dist/");
